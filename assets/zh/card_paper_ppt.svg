@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 472 182" width="472" height="182" shape-rendering="crispEdges">
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity="0.06"/></pattern>
+    <style>
+      .pulse { animation: pu 3.4s ease-in-out infinite; }
+      @keyframes pu { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  
+  <path d="M6,0 H466 V2 H470 V6 H472 V176 H470 V180 H466 V182 H6 V180 H2 V176 H0 V6 H2 V2 H6 Z" fill="#101622"/>
+  <path d="M6,0 H466 V2 H6 Z M6,180 H466 V182 H6 Z M0,6 H2 V176 H0 Z M470,6 H472 V176 H470 Z" fill="#1E2A40"/>
+  <rect x="2" y="2" width="4" height="2" fill="#1E2A40"/>
+  <rect x="466" y="2" width="4" height="2" fill="#1E2A40"/>
+  <rect x="2" y="178" width="4" height="2" fill="#1E2A40"/>
+  <rect x="466" y="178" width="4" height="2" fill="#1E2A40"/>
+  <!-- Delicate ice-blue pixel corner pins -->
+  <rect x="8" y="8" width="3" height="3" fill="#38BDF8" opacity="0.75"/>
+  <rect x="461" y="8" width="3" height="3" fill="#38BDF8" opacity="0.75"/>
+  <rect x="8" y="171" width="3" height="3" fill="#2E4366"/>
+  <rect x="461" y="171" width="3" height="3" fill="#2E4366"/>
+
+  <rect class="pulse" x="24" y="4" width="76" height="3" fill="#38BDF8"/>
+
+  <text x="24" y="30" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Hiragino Sans GB', sans-serif" font-size="12" font-weight="700" letter-spacing="1" fill="#38BDF8">项目 01  //  Python  ·  ★ 3</text>
+  <rect x="24" y="40" width="424" height="2" fill="#1E2A40"/>
+
+  <rect x="24" y="54" width="58" height="58" fill="#0A0F1A"/>
+  <rect x="24" y="54" width="58" height="2" fill="#38BDF8" opacity="0.65"/>
+  <rect x="24" y="110" width="58" height="2" fill="#1E2A40"/>
+  <g transform="translate(29, 59)">
+    <path fill="#070B12" d="M6,3h36v3h-36zM3,6h3v3h-3zM42,6h3v3h-3zM3,9h3v3h-3zM42,9h3v3h-3zM3,12h3v3h-3zM42,12h3v3h-3zM3,15h3v3h-3zM42,15h3v3h-3zM3,18h3v3h-3zM42,18h3v3h-3zM3,21h3v3h-3zM42,21h3v3h-3zM3,24h3v3h-3zM42,24h3v3h-3zM3,27h3v3h-3zM42,27h3v3h-3zM3,30h3v3h-3zM42,30h3v3h-3zM6,33h36v3h-36zM18,36h3v3h-3zM27,36h3v3h-3zM15,39h3v3h-3zM30,39h3v3h-3zM12,42h6v3h-6zM30,42h6v3h-6z"/>
+<path fill="#38BDF8" d="M6,6h36v3h-36zM6,9h3v3h-3zM39,9h3v3h-3zM6,12h3v3h-3zM21,12h15v3h-15zM39,12h3v3h-3zM6,15h3v3h-3zM39,15h3v3h-3zM6,18h3v3h-3zM39,18h3v3h-3zM6,21h3v3h-3zM39,21h3v3h-3zM6,24h3v3h-3zM12,24h24v3h-24zM39,24h3v3h-3zM6,27h3v3h-3zM39,27h3v3h-3zM6,30h36v3h-36z"/>
+<path fill="#F5B971" d="M12,12h6v3h-6zM12,15h6v3h-6zM12,18h6v3h-6z"/>
+<path fill="#93E5FF" d="M21,18h15v3h-15zM21,21h15v3h-15z"/>
+  </g>
+
+  <text x="96" y="74" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Hiragino Sans GB', sans-serif" font-size="20" font-weight="800" fill="#EAF2FF">paper-ppt-cn 学术演说</text>
+  <text x="96" y="98" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Hiragino Sans GB', sans-serif" font-size="13" fill="#EAF2FF" opacity="0.92">中文学术 PPT 与逐页讲稿自动生成 Skill</text>
+  <text x="96" y="120" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Hiragino Sans GB', sans-serif" font-size="12" fill="#7D8CA8">模板驱动 · 论文数据源解析 · 可追溯引用来源</text>
+
+  <rect x="24" y="140" width="424" height="2" fill="#1E2A40"/>
+  <text x="24" y="164" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Hiragino Sans GB', sans-serif" font-size="12" fill="#7D8CA8">Codex Skill · 学术效率</text>
+  <text x="448" y="164" text-anchor="end" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Hiragino Sans GB', sans-serif" font-size="12.5" font-weight="700" fill="#38BDF8">查看仓库 →</text>
+  <rect x="2" y="2" width="468" height="178" fill="url(#scan)"/>
+</svg>

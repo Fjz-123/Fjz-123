@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 296 34" width="296" height="34" shape-rendering="crispEdges">
+  <rect x="2" y="0" width="292" height="34" fill="#132033"/>
+  <rect x="0" y="2" width="296" height="30" fill="#132033"/>
+  <rect x="2" y="0" width="292" height="2" fill="#F5B971"/>
+  <rect x="2" y="32" width="292" height="2" fill="#F5B971"/>
+  <rect x="0" y="2" width="2" height="30" fill="#F5B971"/>
+  <rect x="294" y="2" width="2" height="30" fill="#F5B971"/>
+  
+  <text x="148" y="22" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'Hiragino Sans GB', sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.8" fill="#F5B971">✦ INTERACTIVE PIXEL STUDIO ↗</text>
+</svg>
