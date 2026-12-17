@@ -1,0 +1,7 @@
+preview.html
+preview_dark.png
+render_preview.mjs
+__pycache__/
+*.pyc
+
+snake.workflow.yml
