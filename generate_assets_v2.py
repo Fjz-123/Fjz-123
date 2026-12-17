@@ -441,20 +441,20 @@ def build_hero(lang="en"):
         <rect x="40" y="34" width="248" height="2" fill="{C['line_hi']}"/>
         <rect x="40" y="60" width="248" height="2" fill="{C['line']}"/>
         <rect class="led" x="52" y="45" width="6" height="6" fill="{C['ice']}"/>
-        <text x="68" y="52" font-family="{ZH_FONT}" font-size="12" font-weight="600" letter-spacing="1.2" fill="{C['ice_pale']}">在线 · 中国重庆 · GMT+8</text>
+        <text x="68" y="52" font-family="{ZH_FONT}" font-size="12" font-weight="600" letter-spacing="1.2" fill="{C['ice_pale']}">在线 · 中国北京 · GMT+8</text>
 """
         title_block = f"""
         <text x="42" y="122" font-family="{ZH_FONT}" font-size="42" font-weight="800" letter-spacing="4" fill="{C['silver']}">冯敬钊</text>
         <text x="194" y="120" font-family="{MONO_FONT}" font-size="19" font-weight="700" letter-spacing="2" fill="{C['ice']}">/ JINGZHAO FENG</text>
         <rect x="40" y="136" width="446" height="2" fill="{C['line_hi']}"/>
         <rect class="scan-bar" x="40" y="136" width="64" height="2" fill="{C['ice_hi']}"/>
-        <text x="42" y="164" font-family="{ZH_FONT}" font-size="15" font-weight="700" letter-spacing="1.5" fill="{C['amber']}">@Fjz-123  //  人工智能系统与智能体实验室</text>
-        <text x="42" y="198" font-family="{ZH_FONT}" font-size="13.5" fill="{C['ice_hi']}">▸  大模型训练实验  ·  Agent 技能开发  ·  程序化视觉</text>
-        <text x="42" y="222" font-family="{ZH_FONT}" font-size="13" fill="{C['muted']}">▸  专注可复现的科研与自动化工作流工程</text>
+        <text x="42" y="164" font-family="{ZH_FONT}" font-size="15" font-weight="700" letter-spacing="1.2" fill="{C['amber']}">世界模型 · 人工智能系统 · Agent 技能</text>
+        <text x="42" y="196" font-family="{MONO_FONT}" font-size="12.5" font-weight="600" fill="{C['ice_hi']}">&gt; World Models · AI Systems · Agent Skills</text>
+        <text x="42" y="220" font-family="{ZH_FONT}" font-size="12.5" fill="{C['muted']}">▸ 专注世界模型训练、智能体架构与程序化视觉工程</text>
 """
-        tags_str = "[ PYTHON ]  [ PYTORCH ]  [ CODEX ]  [ THREE.JS ]"
+        tags_str = "[ WORLD MODELS ] [ AI SYSTEMS ] [ AGENTS ]"
     else:
-        pill_txt, pw = px_text_svg("ONLINE  CHONGQING  GMT+8", 64, 42, px_size=2, color=C["ice_pale"])
+        pill_txt, pw = px_text_svg("ONLINE  BEIJING  GMT+8", 64, 42, px_size=2, color=C["ice_pale"])
         pbox = pw + 38
         pill_svg = f"""
         <rect x="40" y="34" width="{pbox}" height="28" fill="#101828"/>
@@ -464,9 +464,9 @@ def build_hero(lang="en"):
         {pill_txt}
 """
         name_txt, nw = px_text_svg("JINGZHAO FENG", 40, 84, px_size=6, color=C["silver"], shadow="#162642")
-        h_txt, _ = px_text_svg("@FJZ-123 // AI SYSTEMS & AGENT LAB", 40, 146, px_size=2, color=C["ice"])
-        s1, _ = px_text_svg("> MODEL TRAINING / AGENT SKILLS", 40, 184, px_size=2, color=C["ice_hi"])
-        s2, _ = px_text_svg("> CREATIVE CODING & AI WORKFLOWS", 40, 208, px_size=2, color=C["muted"])
+        h_txt, _ = px_text_svg("WORLD MODELS / AI SYSTEMS / AGENT SKILLS", 40, 146, px_size=2, color=C["amber"])
+        s1, _ = px_text_svg("> @FJZ-123 // BEIJING AI & WORLD MODEL LAB", 40, 184, px_size=2, color=C["ice_hi"])
+        s2, _ = px_text_svg("> MODEL TRAINING / CODEX SKILLS / 3D CRAFT", 40, 208, px_size=2, color=C["muted"])
         title_block = f"""
         {name_txt}
         <rect x="40" y="134" width="{nw}" height="2" fill="{C['line_hi']}"/>
@@ -475,7 +475,7 @@ def build_hero(lang="en"):
         {s1}
         {s2}
 """
-        tags_str = "[ PYTHON ]  [ PYTORCH ]  [ CODEX ]  [ THREE.JS ]"
+        tags_str = "[ WORLD MODELS ] [ AI SYSTEMS ] [ AGENTS ]"
 
     tags_txt, tw = px_text_svg(tags_str, 52, 254, px_size=2, color=C["silver"])
     tbox = tw + 24
@@ -570,15 +570,15 @@ def build_status(lang="en"):
         rh = f'<text x="506" y="34" font-family="{ZH_FONT}" font-size="14" font-weight="700" letter-spacing="1.5" fill="{C["ice_hi"]}">能力矩阵</text><text x="582" y="34" font-family="{MONO_FONT}" font-size="11.5" fill="{C["dim"]}">// SKILL LOADOUT</text>'
         rows = [
             ("代号", "Fjz-123（冯敬钊）", C["silver"]),
-            ("方向", "AI 系统工程与智能体研究", C["ice_hi"]),
-            ("专注", "大模型训练 / Agent Skills", C["silver"]),
-            ("坐标", "中国 · 重庆  ·  2023 加入", C["muted"]),
-            ("状态", "构建自动化科研与视觉工具", C["amber"]),
+            ("方向", "世界模型 · 人工智能系统", C["ice_hi"]),
+            ("专注", "World Models / Agent Skills", C["silver"]),
+            ("坐标", "中国 · 北京  ·  2023 加入", C["muted"]),
+            ("状态", "探索世界模型与智能体工程", C["amber"]),
         ]
         skills = [
-            ("Python / PyTorch 深度学习", 10),
+            ("世界模型 / PyTorch 深度学习", 10),
+            ("人工智能系统 / GPU 算力训练", 9),
             ("Agent 技能 / Codex 工程", 9),
-            ("模型训练 / GPU 算力实验", 8),
             ("程序化视觉 / Three.js 3D", 8),
             ("自动化工具链 / CLI", 9),
         ]
@@ -590,15 +590,15 @@ def build_status(lang="en"):
         lh, rh = lt_svg, rt_svg
         rows = [
             ("HANDLE", "Fjz-123 (Jingzhao Feng)", C["silver"]),
-            ("ROLE", "AI Builder & Researcher", C["ice_hi"]),
-            ("FOCUS", "LLM / Agent Skills / Training", C["silver"]),
-            ("BASE", "Chongqing, CN  ·  Since 2023", C["muted"]),
+            ("ROLE", "World Models & AI Systems", C["ice_hi"]),
+            ("FOCUS", "World Models / Agent Skills", C["silver"]),
+            ("BASE", "Beijing, China · Since 2023", C["muted"]),
             ("QUEST", "Autonomous Lab & Systems", C["amber"]),
         ]
         skills = [
-            ("PYTHON / PYTORCH", 10),
+            ("WORLD MODELS / PYTORCH", 10),
+            ("AI SYSTEMS / GPU TRAIN", 9),
             ("AGENT SKILLS / CODEX", 9),
-            ("MODEL TRAINING / GPU", 8),
             ("CREATIVE / THREE.JS", 8),
             ("AUTOMATION / CLI", 9),
         ]
@@ -750,14 +750,14 @@ def build_cards(lang="en"):
             "pal": {"b": "#070B12", "d": "#1A253D", "c": C["ice"], "i": C["indigo"], "w": "#FFFFFF"},
             "tag_en": "QUEST 02 // R&D // ACTIVE LAB",
             "tag_zh": "项目 02  //  实验研发  ·  持续更新",
-            "title_en": "AI & AGENT LAB",
-            "title_zh": "AI 训练与创意实验室",
-            "l1_en": "Model Training & Multi-Agent Workflows",
-            "l2_en": "GPU orchestration · Procedural 3D · Visual craft",
-            "l1_zh": "模型训练实验与多智能体自动化工作流",
-            "l2_zh": "GPU 实验编排 · 程序化视觉 · Three.js 创作",
-            "foot_en": "PYTORCH / AGENTS / 3D",
-            "foot_zh": "PyTorch · 智能体 · 3D",
+            "title_en": "WORLD MODEL & AI LAB",
+            "title_zh": "世界模型与智能体实验室",
+            "l1_en": "World Models, AI Systems & Agent Workflows",
+            "l2_en": "GPU training · Codex Skills · Procedural 3D",
+            "l1_zh": "世界模型训练、人工智能系统与多智能体工程",
+            "l2_zh": "GPU 实验编排 · Agent 技能 · 程序化视觉",
+            "foot_en": "WORLD MODELS / AI / AGENTS",
+            "foot_zh": "世界模型 · AI 系统 · Agent",
             "cta_en": "EXPLORE >",
             "cta_zh": "进入仓库 →",
         },
