@@ -8,7 +8,7 @@
   <a href="https://fjz-123.github.io/?lang=zh"><img src="./assets/nav/btn_portal_zh.svg" height="32" alt="进入全屏交互式像素主页" /></a>
 </p>
 
-<img src="./assets/zh/hero_banner.svg" width="100%" alt="冯敬钊 — 苍蓝山城像素实验室" />
+<img src="./assets/zh/hero_banner.svg" width="100%" alt="冯旌钊 — 苍蓝山城像素实验室" />
 
 <br />
 

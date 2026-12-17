@@ -444,7 +444,7 @@ def build_hero(lang="en"):
         <text x="68" y="52" font-family="{ZH_FONT}" font-size="12" font-weight="600" letter-spacing="1.2" fill="{C['ice_pale']}">在线 · 中国北京 · GMT+8</text>
 """
         title_block = f"""
-        <text x="42" y="122" font-family="{ZH_FONT}" font-size="42" font-weight="800" letter-spacing="4" fill="{C['silver']}">冯敬钊</text>
+        <text x="42" y="122" font-family="{ZH_FONT}" font-size="42" font-weight="800" letter-spacing="4" fill="{C['silver']}">冯旌钊</text>
         <text x="194" y="120" font-family="{MONO_FONT}" font-size="19" font-weight="700" letter-spacing="2" fill="{C['ice']}">/ JINGZHAO FENG</text>
         <rect x="40" y="136" width="446" height="2" fill="{C['line_hi']}"/>
         <rect class="scan-bar" x="40" y="136" width="64" height="2" fill="{C['ice_hi']}"/>
@@ -569,7 +569,7 @@ def build_status(lang="en"):
         lh = f'<text x="28" y="34" font-family="{ZH_FONT}" font-size="14" font-weight="700" letter-spacing="1.5" fill="{C["ice_hi"]}">运行档案</text><text x="104" y="34" font-family="{MONO_FONT}" font-size="11.5" fill="{C["dim"]}">// OPERATOR.SYS</text>'
         rh = f'<text x="506" y="34" font-family="{ZH_FONT}" font-size="14" font-weight="700" letter-spacing="1.5" fill="{C["ice_hi"]}">能力矩阵</text><text x="582" y="34" font-family="{MONO_FONT}" font-size="11.5" fill="{C["dim"]}">// SKILL LOADOUT</text>'
         rows = [
-            ("代号", "Fjz-123（冯敬钊）", C["silver"]),
+            ("代号", "Fjz-123（冯旌钊）", C["silver"]),
             ("方向", "世界模型 · 人工智能系统", C["ice_hi"]),
             ("专注", "World Models / Agent Skills", C["silver"]),
             ("坐标", "中国 · 北京  ·  2023 加入", C["muted"]),
